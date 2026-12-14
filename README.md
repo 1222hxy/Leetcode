@@ -1,4 +1,16 @@
-# LeetCode 刷题记录
+# LeetCode practice
+
+I keep my first attempts in the root directory and revisit problems in [review/](review/). The notes below are in Chinese.
+
+## Three places to start
+
+- [Binary search](704.py) · Why does `right = mid` work when the search interval is `[left, right)`?
+- [Longest substring without repeating characters](review/3.py) · Two ways to shrink a sliding window when a character repeats.
+- [Spiral Matrix II](59.py) · Compare the index arithmetic in the first version with the explicit layer boundaries in the second.
+
+Problem 2 is a list-based arithmetic exercise. The linked-list version is still open.
+
+## 刷题记录
 
 记录在 [力扣（LeetCode 中国）](https://leetcode.cn/) 上的 Python 刷题练习、思路笔记和复习代码。
 
@@ -9,7 +21,7 @@
 | 题号 | 题目标题 | 练习代码 | 复习代码 |
 | --- | --- | --- | --- |
 | 1 | [两数之和](https://leetcode.cn/problems/two-sum/) | [1.py](1.py) | [review/1.py](review/1.py) |
-| 2 | [两数相加](https://leetcode.cn/problems/add-two-numbers/) | [2.py](2.py) | [review/2.py](review/2.py)（待补充） |
+| 2 | [两数相加](https://leetcode.cn/problems/add-two-numbers/) | [2.py](2.py) | 待补充 |
 | 3 | [无重复字符的最长子串](https://leetcode.cn/problems/longest-substring-without-repeating-characters/) | [3.py](3.py) | [review/3.py](review/3.py) |
 | 26 | [删除有序数组中的重复项](https://leetcode.cn/problems/remove-duplicates-from-sorted-array/) | [26.py](26.py) | [review/26.py](review/26.py) |
 | 59 | [螺旋矩阵 II](https://leetcode.cn/problems/spiral-matrix-ii/) | [59.py](59.py) | — |
